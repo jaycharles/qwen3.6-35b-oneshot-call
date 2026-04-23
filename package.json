@@ -1,0 +1,11 @@
+{
+  "name": "p2p-video-call",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "packages/signaling-server",
+    "packages/webrtc-sdk",
+    "packages/client"
+  ]
+}
